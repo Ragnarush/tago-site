@@ -84,7 +84,7 @@
             <tbody>
               <tr><td>Mes données</td><td>Profil de l'entreprise, Clients, Fournisseurs, Bons de commande, Produits et services</td></tr>
               <tr><td>Outils</td><td>Pour mon comptable, Calcul de taxes, Calcul de retenues, Sauvegarde, Calendrier</td></tr>
-              <tr><td>Réglages</td><td>Factures et PDF, Pointage automatique, Fiscalité, Préférences, TAGO Pro, À propos, Aide</td></tr>
+              <tr><td>Réglages</td><td>Factures et PDF, Pointage et trajets, Fiscalité, Préférences, TAGO Pro, À propos, Aide</td></tr>
             </tbody>
           </table>
         </div>
@@ -133,9 +133,9 @@
         <h3 id="zones">Créer une zone de travail</h3>
         <p>Dans <strong>Pointage</strong>, passez à la vue <strong>Zones</strong> et touchez <strong>Ajouter une zone</strong> : cherchez son adresse ou placez-la sur la carte, puis ajustez son rayon. L'adresse tapée n'est envoyée au service de localisation de Google que si vous touchez <strong>Chercher l'adresse</strong>, et TAGO ne la garde pas : seul le centre de la zone est enregistré. Vous pouvez toujours placer le centre sur la carte ou coller des coordonnées à la place. Vous pourrez ensuite pointer d'un geste dans la vue <strong>Suivi</strong> (<strong>Pointer chez…</strong>), sans permission de localisation : pointer à la main ne lit aucune position.</p>
         <h3 id="auto">Pointer automatiquement à l'arrivée</h3>
-        <p><span class="path">⋮ › Pointage automatique</span>. C'est désactivé par défaut ; TAGO vous demande votre consentement, puis Android vous demande la permission de localisation. La position est traitée sur le téléphone et n'est pas transmise.</p>
+        <p><span class="path">⋮ › Pointage et trajets</span>. C'est désactivé par défaut ; TAGO vous demande votre consentement, puis Android vous demande la permission de localisation. La position est traitée sur le téléphone et n'est pas transmise.</p>
         <h3 id="auto-missed">Le pointage automatique ne s'est pas déclenché</h3>
-        <p>Les causes habituelles : localisation éteinte, économiseur de batterie qui endort TAGO, ou zone trop petite. Vérifiez que la détection est bien activée dans <span class="path">⋮ › Pointage automatique</span>, et qu'Android permet à TAGO d'accéder à la position en tout temps. Une séance manquée s'ajoute à la main avec <strong>Ajouter une séance</strong>, dans <strong>Suivi</strong>.</p>
+        <p>Les causes habituelles : localisation éteinte, économiseur de batterie qui endort TAGO, ou zone trop petite. Vérifiez que la détection est bien activée dans <span class="path">⋮ › Pointage et trajets</span>, et qu'Android permet à TAGO d'accéder à la position en tout temps. Une séance manquée s'ajoute à la main avec <strong>Ajouter une séance</strong>, dans <strong>Suivi</strong>.</p>
         <p><strong>Suivi</strong> montre toutes vos séances. La carte <strong>Filtres</strong> les trie par zone, par période et par statut (<strong>À facturer</strong> ou <strong>Facturées</strong>), avec le temps pointé, et sa loupe cherche une zone, un client ou une note. Touchez une séance pour la corriger, ou sélectionnez-en plusieurs par un appui long pour les partager en CSV ou en .ics, ou les supprimer.</p>
         <h3 id="bill-hours">Facturer vos heures pointées</h3>
         <p>Dans <strong>Suivi</strong>, touchez <strong>Facturer</strong> sur une séance terminée : ses heures s'ajoutent à un nouveau document ou à un brouillon déjà commencé, et vous fixez le taux à l'écran suivant. La séance affiche ensuite <strong>Facturé</strong> et ne peut pas être facturée deux fois.</p>
@@ -144,10 +144,10 @@
 
       <section id="mileage">
         <h2>6. Kilométrage</h2>
-        <p>Dans <strong>Pointage</strong>, la vue <strong>Trajets</strong> tient un carnet par véhicule : trajets d'affaires, et relevé du compteur au 1<sup>er</sup> janvier et au 31 décembre avec photo. C'est gratuit et sans limite. Le menu ⋮ de la section <strong>Véhicules</strong> ajoute un véhicule et montre les <strong>Véhicules retirés</strong>, avec leurs chiffres de l'année.</p>
+        <p>Dans <strong>Pointage</strong>, la vue <strong>Trajets</strong> tient un carnet par véhicule : trajets d'affaires, et relevé de l'odomètre au 1<sup>er</sup> janvier et au 31 décembre avec photo. C'est gratuit et sans limite. Le menu ⋮ de la section <strong>Véhicules</strong> ajoute un véhicule et montre les <strong>Véhicules retirés</strong>, avec leurs chiffres de l'année.</p>
         <p>Sous <strong>Trajets possibles</strong>, TAGO suggère des trajets à partir de vos zones pointées. Rien n'est ajouté tout seul : chaque trajet attend votre confirmation. La liste des trajets se filtre par mois et par véhicule ; un appui long en sélectionne pour les partager en CSV. Le carnet de l'année se remet au comptable en .xlsx depuis <span class="path">⋮ › Pour mon comptable</span>.</p>
         <h3 id="gps-trip">Mesurer un trajet par GPS (Pro)</h3>
-        <p>Touchez <strong>Mesurer un trajet (GPS)</strong>. TAGO peut aussi vous le proposer quand le téléphone détecte que vous roulez (<strong>Proposer un trajet quand je roule</strong>, dans <span class="path">⋮ › Pointage automatique</span>) ; sans votre toucher, rien n'est mesuré. Seul le total des kilomètres est gardé, jamais le tracé.</p>
+        <p>Touchez <strong>Mesurer un trajet (GPS)</strong>. TAGO peut aussi vous le proposer quand le téléphone détecte que vous roulez (<strong>Proposer un trajet quand je roule</strong>, dans <span class="path">⋮ › Pointage et trajets</span>) ; sans votre toucher, rien n'est mesuré. Seul le total des kilomètres est gardé, jamais le tracé.</p>
         <div class="tip"><p>L'<strong>économie d'énergie</strong> du téléphone coupe le GPS dès que l'écran s'éteint, même téléphone branché : la distance serait incomplète. TAGO vous en avertit ; désactivez l'économie d'énergie pour le trajet.</p></div>
       </section>
 
