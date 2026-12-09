@@ -215,6 +215,11 @@
           <summary>Is there an iPhone version?</summary>
           <div><p>It's planned, but not available yet.</p></div>
         </details>
+        <details id="faq-grapheneos">
+          <summary>Does TAGO work on GrapheneOS?</summary>
+          <div><p>Yes. With sandboxed Google Play, everything works as on any other Android phone. Without Google Play, TAGO still works, with some limits: automatic clock-in is less precise (checked about every 15 minutes), the document scanner is replaced by the phone's camera, and Google Drive copies and buying TAGO Pro aren't available.</p>
+          <p>With sandboxed Google Play, GrapheneOS may show an "Error in Google Play services" notice mentioning <code>memory_DCL</code> and <code>DENY_EXECMEM</code>. It comes from Google Play services, not from TAGO: GrapheneOS stops Play from loading code in memory and tells you so. Nothing is broken, and you can ignore it. To stop seeing it, open the settings of the Google Play services app, under "Exploit protection", and allow "Dynamic code loading via memory". This only affects Google Play services, not TAGO.</p></div>
+        </details>
         <details id="faq-law-25">
           <summary>What does Quebec's Act 25 ask of me, with my clients' contact details?</summary>
           <div><p>A person in charge of protecting personal information (you, by default), rules published in plain terms, an incident register, and an answer within 30 days to a client who asks for their information. The details, and what TAGO does for you: <a href="law-25.html">Quebec's Act 25 and you</a>.</p></div>
