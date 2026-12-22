@@ -52,7 +52,7 @@
         <li><a href="#menu">Où trouver quoi</a></li>
         <li><a href="#invoices">Factures et paiements</a></li>
         <li><a href="#expenses">Reçus et dépenses</a></li>
-        <li><a href="#time">Pointage par zone</a></li>
+        <li><a href="#time">Pointage</a></li>
         <li><a href="#mileage">Kilométrage</a></li>
         <li><a href="#accountant">Pour le comptable</a></li>
         <li><a href="#backup">Sauvegarde et nouveau téléphone</a></li>
@@ -131,16 +131,19 @@
       </section>
 
       <section id="time">
-        <h2>5. Pointage par zone</h2>
+        <h2>5. Pointage</h2>
         <h3 id="zones">Créer une zone de travail</h3>
         <p>Dans <strong>Pointage</strong>, passez à la vue <strong>Zones</strong> et touchez <strong>Nouvelle zone</strong> : cherchez son adresse ou placez-la sur la carte, puis ajustez son rayon. L'adresse tapée n'est envoyée au service de localisation de Google que si vous touchez <strong>Chercher l'adresse</strong>, et TAGO ne la garde pas : seul le centre de la zone est enregistré. Vous pouvez toujours placer le centre sur la carte ou coller des coordonnées à la place. Vous pourrez ensuite pointer d'un geste, sans permission de localisation : touchez la zone sous <strong>Pointer chez</strong>, dans la vue <strong>Séances</strong>, ou <strong>Pointer</strong> sur sa fiche, dans <strong>Zones</strong>. Pointer à la main ne lit aucune position.</p>
+        <h3 id="client-visits">Pointer chez un client, sans zone</h3>
+        <p>Si vous allez chez beaucoup de clients pour de courtes visites, pas besoin d'une zone pour chacun. Dans la vue <strong>Séances</strong>, choisissez <strong>Un client</strong> sous <strong>Pointer chez</strong>, puis touchez le client. <strong>Autre client…</strong> ouvre la liste complète, où vous pouvez aussi en créer un : son nom suffit. Touchez <strong>Dépointer</strong> en partant. Aucune position n'est lue, et si la séance reste ouverte, TAGO vous rappelle de la fermer.</p>
+        <p>Ces séances restent sur votre téléphone. Elles ne vont dans votre calendrier que si vous le choisissez sous <strong>Séances chez un client</strong>, dans <span class="path">⋮ › Calendrier</span>, avec ou sans le nom du client.</p>
         <h3 id="auto">Pointer automatiquement à l'arrivée</h3>
         <p><span class="path">⋮ › Pointage et trajets</span>. C'est désactivé par défaut ; TAGO vous demande votre consentement, puis Android vous demande la permission de localisation. La position est traitée sur le téléphone et n'est pas transmise.</p>
         <h3 id="auto-missed">Le pointage automatique ne s'est pas déclenché</h3>
         <p>Les causes habituelles : localisation éteinte, économiseur de batterie qui endort TAGO, ou zone trop petite. Vérifiez que la détection est bien activée dans <span class="path">⋮ › Pointage et trajets</span>, et qu'Android permet à TAGO d'accéder à la position en tout temps. Une séance manquée s'ajoute à la main avec <strong>Nouvelle séance</strong>, dans <strong>Séances</strong>.</p>
         <p><strong>Séances</strong> montre toute la liste. La carte <strong>Filtres</strong> les trie par zone, par période et par statut (<strong>À facturer</strong> ou <strong>Facturées</strong>), avec le temps pointé, et sa loupe cherche une zone, un client ou une note. Touchez une séance pour la corriger, ou sélectionnez-en plusieurs par un appui long pour les partager en CSV ou en .ics, ou les supprimer.</p>
         <h3 id="bill-hours">Facturer vos heures pointées</h3>
-        <p>Dans <strong>Séances</strong>, touchez <strong>Facturer</strong> sur une séance terminée : ses heures s'ajoutent à un nouveau document ou à un brouillon déjà commencé, et vous fixez le taux à l'écran suivant. La séance affiche ensuite <strong>Facturé</strong> et ne peut pas être facturée deux fois.</p>
+        <p>Dans <strong>Séances</strong>, touchez <strong>Facturer</strong> sur une séance terminée : ses heures s'ajoutent à un nouveau document ou à un brouillon déjà commencé, et vous fixez le taux à l'écran suivant. La séance affiche ensuite <strong>Facturé</strong> et ne peut pas être facturée deux fois. Une séance pointée chez un client se facture de la même façon ; si le document est au nom d'un autre client, TAGO vous le dit avant.</p>
         <p>Pour facturer d'un coup toutes les heures d'un client sur une période, partez plutôt de la facture : choisissez le client, puis touchez <strong>Importer les heures d'une période</strong> dans l'éditeur et cochez les séances à ajouter.</p>
       </section>
 

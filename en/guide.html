@@ -52,7 +52,7 @@
         <li><a href="#menu">Where to find things</a></li>
         <li><a href="#invoices">Invoices and payments</a></li>
         <li><a href="#expenses">Receipts and expenses</a></li>
-        <li><a href="#time">Time tracking by zone</a></li>
+        <li><a href="#time">Time tracking</a></li>
         <li><a href="#mileage">Mileage</a></li>
         <li><a href="#accountant">For the accountant</a></li>
         <li><a href="#backup">Backup and new phone</a></li>
@@ -130,16 +130,19 @@
       </section>
 
       <section id="time">
-        <h2>5. Time tracking by zone</h2>
+        <h2>5. Time tracking</h2>
         <h3 id="zones">Create a work zone</h3>
         <p>In <strong>Time tracking</strong>, switch to the <strong>Zones</strong> view and tap <strong>New zone</strong>: search for its address or place it on the map, then adjust its radius. The address you type is sent to Google's location service only if you tap <strong>Search address</strong>, and TAGO doesn't keep it: only the zone's centre is saved. You can always place the centre on the map or paste coordinates instead. You can then clock in with a tap, with no location permission: tap the zone under <strong>Clock in at</strong> in the <strong>Sessions</strong> view, or <strong>Clock in</strong> on its card in <strong>Zones</strong>. Clocking in by hand reads no position.</p>
+        <h3 id="client-visits">Clock in at a client, with no zone</h3>
+        <p>If you see many clients for short visits, you don't need a zone for each. In the <strong>Sessions</strong> view, choose <strong>A client</strong> under <strong>Clock in at</strong>, then tap the client. <strong>Another client…</strong> opens the full list, where you can also create one: a name is enough. Tap <strong>Clock out</strong> when you leave. No location is read, and if the session stays open, TAGO reminds you to close it.</p>
+        <p>These sessions stay on your phone. They go to your calendar only if you choose so under <strong>Sessions at a client</strong>, in <span class="path">⋮ › Calendar</span>, with or without the client's name.</p>
         <h3 id="auto">Clock in automatically on arrival</h3>
         <p><span class="path">⋮ › Automatic time tracking</span>. It's off by default; TAGO asks for your consent, then Android asks for location permission. Your location is processed on the phone and never sent.</p>
         <h3 id="auto-missed">Automatic tracking didn't trigger</h3>
         <p>The usual causes: location turned off, a battery saver putting TAGO to sleep, or a zone that's too small. Check that detection is turned on in <span class="path">⋮ › Automatic time tracking</span>, and that Android lets TAGO use your location all the time. A missed session can be added by hand with <strong>New session</strong>, in <strong>Sessions</strong>.</p>
         <p><strong>Sessions</strong> shows the whole list. The <strong>Filters</strong> card sorts them by zone, by period and by status (<strong>To bill</strong> or <strong>Billed</strong>), with the time tracked, and its magnifying glass searches for a zone, a client or a note. Tap a session to correct it, or press and hold to select several and share them as CSV or .ics, or delete them.</p>
         <h3 id="bill-hours">Bill your tracked hours</h3>
-        <p>In <strong>Sessions</strong>, tap <strong>Bill</strong> on a finished session: its hours are added to a new document or to a draft you've already started, and you set the rate on the next screen. The session then shows <strong>Billed</strong> and can't be billed twice.</p>
+        <p>In <strong>Sessions</strong>, tap <strong>Bill</strong> on a finished session: its hours are added to a new document or to a draft you've already started, and you set the rate on the next screen. The session then shows <strong>Billed</strong> and can't be billed twice. A session clocked at a client is billed the same way; if the document is in another client's name, TAGO tells you first.</p>
         <p>To bill all of a client's hours over a period at once, start from the invoice instead: choose the client, then tap <strong>Import hours for a period</strong> in the editor and tick the sessions to add.</p>
       </section>
 
